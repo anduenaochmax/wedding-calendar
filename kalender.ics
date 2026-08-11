@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anduena och Max//Wedding Calendar//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anduena-max-wedding-weekend-20270827-v3@wedding-calendar
+DTSTAMP:20260811T164346Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Anduena & Max bröllopshelg
+LOCATION:Baldersnäs Herrgård
+DESCRIPTION:Välkomna till vår bröllopshelg! Inbjudan med mer information kommer.
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
